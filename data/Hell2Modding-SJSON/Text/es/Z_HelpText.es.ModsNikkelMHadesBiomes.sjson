@@ -4,7 +4,7 @@
     // // #region Button/Use Prompts
     // {
     // 	Id = "ModsNikkelMHadesBiomes_HadesRunStartDoorUseText"
-    // 	DisplayName = "{I} {#UseTextPreReqFormat}Descend into Nightmare"
+    DisplayName = "{I} {#UseTextPreReqFormat}Descender a la pesadilla"
     // }
     {
       Id = "UseLeaveRoomAsphodel_Reroll"
@@ -80,7 +80,7 @@
     }
     // {
     // 	Id = "ModsNikkelMHadesBiomesPoisonedNoCureHint"
-    // 	DisplayName = "Poison will wear off automatically!"
+    DisplayName = "¡El envenenamiento se pasará automaticamente!"
     // }
     // {
     // 	Id = "ModsNikkelMHadesBiomesSpeedrunSettingsEnabled"
@@ -92,11 +92,11 @@
     // }
     // {
     //   Id = "ModsNikkelMHadesBiomes_Codex_Unlocked_Subtitle"
-    //   DisplayName = "Achilles' Codex"
+    DisplayName = "Codice de Aquiles"
     // }
     // {
     //   Id = "ModsNikkelMHadesBiomes_MemoryUnlocked_Title"
-    //   DisplayName = "MEMORY UNLOCKED"
+    DisplayName = "MEMORIA DESBLOQUEADA"
     // }
     // // #endregion
     // // #region Save File & Location Indicators
@@ -197,11 +197,11 @@
       DisplayName = "Roquita"
       Description = ""
     }
-    // {
-    // 	Id = "HarpySupportUnit"
-    // 	DisplayName = "The other Furies"
-    // 	Description = ""
-    // }
+    {
+      Id = "HarpySupportUnit"
+      DisplayName = "Las otras Eirinas"
+    	Description = ""
+    }
     {
       Id = "ModsNikkelMHadesBiomes_Eurydice_Orpheus"
       DisplayName = "Orfeo y Eurídice"
@@ -217,99 +217,99 @@
     // 	DisplayName = "{#DialogueItalicFormat}The warriors offer one of several premium goods."
     // }
     // // #region Dream Run Visage Names
+    {
+      Id = "ModsNikkelMHadesBiomes_Harpy_DreamRun01"
+      DisplayName = "Semblante de Megaera"
+    }
+    {
+      Id = "ModsNikkelMHadesBiomes_Harpy2_DreamRun01"
+      DisplayName = "Semblante de Alecto"
+    }
+    {
+     	Id = "ModsNikkelMHadesBiomes_Harpy3_DreamRun01"
+      DisplayName = "Semblante de Tisífone"
+    }
     // {
-    // 	Id = "ModsNikkelMHadesBiomes_Harpy_DreamRun01"
-    // 	DisplayName = "Visage of Megaera"
-    // }
-    // {
-    // 	Id = "ModsNikkelMHadesBiomes_Harpy2_DreamRun01"
-    // 	DisplayName = "Visage of Alecto"
-    // }
-    // {
-    // 	Id = "ModsNikkelMHadesBiomes_Harpy3_DreamRun01"
-    // 	DisplayName = "Visage of Tisiphone"
-    // }
-    // {
-    // 	Id = "ModsNikkelMHadesBiomes_HydraHeadImmortal_DreamRun01"
-    // 	DisplayName = "Visage of the Bone Hydra"
-    // }
-    // {
-    // 	Id = "ModsNikkelMHadesBiomes_HydraHeadImmortal_DreamRun02"
-    // 	DisplayName = "Visage of Lernie"
-    // }
-    // {
-    // 	Id = "ModsNikkelMHadesBiomes_Minotaur_DreamRun01"
-    // 	DisplayName = "Visage of the Minotaur"
-    // }
-    // {
-    // 	Id = "ModsNikkelMHadesBiomes_Minotaur_Full_DreamRun01"
-    // 	DisplayName = "Visage of Asterius"
-    // }
-    // {
-    // 	Id = "ModsNikkelMHadesBiomes_Theseus_DreamRun01"
-    // 	DisplayName = "Visage of Theseus"
-    // }
-    // {
-    // 	Id = "ModsNikkelMHadesBiomes_Hades_DreamRun01"
-    // 	DisplayName = "Visage of Hades"
-    // }
-    // {
-    // 	Id = "ModsNikkelMHadesBiomes_Charon_DreamRun01"
-    // 	DisplayName = "Visage of Charon"
-    // }
-    // {
-    // 	Id = "ModsNikkelMHadesBiomes_CrawlerMiniBoss_DreamRun01"
-    // 	DisplayName = "Visage of the Tiny Vermin"
-    // }
-    // {
-    // 	Id = "ModsNikkelMHadesBiomes_DreamBossesDefeatedMessage"
-    // 	DisplayName = "VISAGES VANQUISHED"
-    // }
-    // {
-    // 	Id = "ModsNikkelMHadesBiomes_Objective_ThanatosKills_DreamRun"
-    // 	DisplayName = "{#TeamFormat}Foes Slain by {#Prev}{#TeamThanFormat}Visage of Thanatos{#Prev}: {$ThanatosKills}"
-    // }
+     	Id = "ModsNikkelMHadesBiomes_HydraHeadImmortal_DreamRun01"
+      DisplayName = "Semblante de Hidra calavérica"
+    }
+    {
+     	Id = "ModsNikkelMHadesBiomes_HydraHeadImmortal_DreamRun02"
+     	DisplayName = "Semblante de Lernie"
+    }
+    {
+     	Id = "ModsNikkelMHadesBiomes_Minotaur_DreamRun01"
+     	DisplayName = "Semblante del Minotauro"
+    }
+    {
+     	Id = "ModsNikkelMHadesBiomes_Minotaur_Full_DreamRun01"
+     	DisplayName = "Semblante de Asterión"
+    }
+    {
+     	Id = "ModsNikkelMHadesBiomes_Theseus_DreamRun01"
+     	DisplayName = "Semblante de Teseo"
+    }
+    {
+     	Id = "ModsNikkelMHadesBiomes_Hades_DreamRun01"
+     	DisplayName = "Semblante de Hades"
+    }
+    {
+     	Id = "ModsNikkelMHadesBiomes_Charon_DreamRun01"
+     	DisplayName = "Semblante de Caronte"
+    }
+    {
+     	Id = "ModsNikkelMHadesBiomes_CrawlerMiniBoss_DreamRun01"
+     	DisplayName = "Semblante de la Alimaña Rey"
+    }
+    {
+     	Id = "ModsNikkelMHadesBiomes_DreamBossesDefeatedMessage"
+     	DisplayName = "SEMBLANTE DERROTADO"
+    }
+    {
+     	Id = "ModsNikkelMHadesBiomes_Objective_ThanatosKills_DreamRun"
+     	DisplayName = "{#TeamFormat}Enemigos derrotados por {#Prev}{#TeamThanFormat}Visage of Tánatos{#Prev}: {$ThanatosKills}"
+    }
     // // #endregion
     // // #endregion
     // // #region Credits
-    // {
-    // 	Id = "ModsNikkelMHadesBiomes_InGameCredits_Craft_NikkelM"
-    // 	DisplayName = "A Mod By"
-    // }
-    // {
-    // 	Id = "ModsNikkelMHadesBiomes_InGameCredits_Info_Special_Shoutouts"
-    // 	DisplayName = "Modding Community Contributors"
-    // }
-    // {
-    // 	Id = "ModsNikkelMHadesBiomes_InGameCredits_Craft_iDeath"
-    // 	DisplayName = "Hell2Modding"
-    // }
-    // {
-    // 	Id = "ModsNikkelMHadesBiomes_InGameCredits_Craft_burn"
-    // 	DisplayName = "Art"
-    // }
-    // {
-    // 	Id = "ModsNikkelMHadesBiomes_InGameCredits_Craft_Magic"
-    // 	DisplayName = "Modutil"
-    // }
-    // {
-    // 	Id = "ModsNikkelMHadesBiomes_InGameCredits_Craft_zannc"
-    // 	DisplayName = "Keepsake Port"
-    // }
-    // {
-    // 	Id = "ModsNikkelMHadesBiomes_InGameCredits_Info_Community_Translators"
-    // 	DisplayName = "Community Translators"
-    // }
-    // {
-    // 	Id = "ModsNikkelMHadesBiomes_InGameCredits_Info_Community"
-    // 	DisplayName =
-    // 	"Special thanks to all members of the Hades modding community \n that helped with testing and provided feedback!"
-    // }
-    // {
-    // 	Id = "ModsNikkelMHadesBiomes_InGameCredits_Info_SGG_Thanks"
-    // 	DisplayName =
-    // 	"Thank you Supergiant Games for creating Hades and Hades II. \n What follows are the original games' credits."
-    // }
+    {
+      Id = "ModsNikkelMHadesBiomes_InGameCredits_Craft_NikkelM"
+      DisplayName = "Un mod hecho por"
+    }
+    {
+     	Id = "ModsNikkelMHadesBiomes_InGameCredits_Info_Special_Shoutouts"
+      DisplayName = "Contribuidores de la Comunidad de Modding"
+    }
+    {
+     	Id = "ModsNikkelMHadesBiomes_InGameCredits_Craft_iDeath"
+     	DisplayName = "Hell2Modding"
+    }
+    {
+      Id = "ModsNikkelMHadesBiomes_InGameCredits_Craft_burn"
+     	DisplayName = "Arte"
+    }
+    {
+     	Id = "ModsNikkelMHadesBiomes_InGameCredits_Craft_Magic"
+     	DisplayName = "Modutil"
+    }
+    {
+     	Id = "ModsNikkelMHadesBiomes_InGameCredits_Craft_zannc"
+     	DisplayName = "Porteo de recuerdos"
+    }
+    {
+     	Id = "ModsNikkelMHadesBiomes_InGameCredits_Info_Community_Translators"
+     	DisplayName = "Traductores de la comunidad"
+    }
+    {
+    	Id = "ModsNikkelMHadesBiomes_InGameCredits_Info_Community"
+     	DisplayName =
+      "¡Agradecimientos especiales a todos los miembros de la comunidad de modding de Hades \n que nos ayudaron testeando y proporcionando Feedback!"
+    }
+    {
+     	Id = "ModsNikkelMHadesBiomes_InGameCredits_Info_SGG_Thanks"
+     	DisplayName =
+     	"Muchas gracias a Supergiant Games por crear Hades y Hades II. \n Lo que sigue son los creditos de los juegos originales."
+    }
     // // #endregion
     // // #region Inventory/Resources
     // // #region Fish
